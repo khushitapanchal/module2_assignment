@@ -1,0 +1,44 @@
+.container{
+    border: 2px solid white;
+    background-color: green;
+    color: white;
+    font-size: 50px;
+    text-indent: 60px;
+    height: 90px;
+    padding-top: 20px;
+    
+}
+.fa-whatsapp{
+    font-size: 50px;
+    text-indent: 20px;
+   
+}
+.today{
+    text-decoration: underline dotted;
+    text-align: center;
+    height: 30px;
+    font-size: 20px;
+    
+}
+.chat1{
+    /*text-indent: 20px;*/
+    font-size: 30px;
+    gap: 5px;
+}
+.chat-time{
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+.chat-time i{
+    font-size: 15px;
+}
+.text-time{
+    text-align: center;
+    text-decoration: overline dotted;
+    font-size: 15px;
+}
+.chat2{
+    text-align: right;
+    font-size: 30px;
+}
